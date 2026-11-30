@@ -1,62 +1,75 @@
 {
  "source": "https://www.ligamas7.com/mod/soccer/situation.aspx?itm=15976",
  "competition": "4ª División Guadalajara · Fútbol 7 · Liga A+7 · Temporada 2026",
- "fetched": "2026-11-24",
+ "fetched": "2026-11-30",
  "standings": [
   {
    "pos": 1,
-   "team": "TALENTO DE BARRIO FC",
-   "pj": 5,
+   "team": "SIENAGA",
+   "pj": 6,
    "pg": 4,
    "pe": 1,
-   "pp": 0,
-   "gf": 17,
-   "gc": 6,
-   "dg": 11,
+   "pp": 1,
+   "gf": 16,
+   "gc": 8,
+   "dg": 8,
    "sn": 0,
    "pts": 13
   },
   {
    "pos": 2,
-   "team": "SIENAGA",
-   "pj": 5,
-   "pg": 3,
+   "team": "TALENTO DE BARRIO FC",
+   "pj": 6,
+   "pg": 4,
    "pe": 1,
    "pp": 1,
-   "gf": 14,
+   "gf": 17,
    "gc": 8,
-   "dg": 6,
+   "dg": 9,
+   "sn": 0,
+   "pts": 13
+  },
+  {
+   "pos": 3,
+   "team": "LEGION LATINA F.C.",
+   "pj": 6,
+   "pg": 4,
+   "pe": 0,
+   "pp": 2,
+   "gf": 21,
+   "gc": 16,
+   "dg": 5,
+   "sn": 0,
+   "pts": 12
+  },
+  {
+   "pos": 4,
+   "team": "PIAR FC",
+   "pj": 6,
+   "pg": 3,
+   "pe": 1,
+   "pp": 2,
+   "gf": 13,
+   "gc": 12,
+   "dg": 1,
    "sn": 0,
    "pts": 10
   },
   {
-   "pos": 3,
-   "team": "PIAR FC",
-   "pj": 5,
-   "pg": 3,
-   "pe": 0,
+   "pos": 5,
+   "team": "F.FUTBOL",
+   "pj": 6,
+   "pg": 2,
+   "pe": 2,
    "pp": 2,
-   "gf": 12,
-   "gc": 11,
+   "gf": 24,
+   "gc": 23,
    "dg": 1,
    "sn": 0,
-   "pts": 9
+   "pts": 8
   },
   {
-   "pos": 4,
-   "team": "LEGION LATINA F.C.",
-   "pj": 5,
-   "pg": 3,
-   "pe": 0,
-   "pp": 2,
-   "gf": 19,
-   "gc": 15,
-   "dg": 4,
-   "sn": 0,
-   "pts": 9
-  },
-  {
-   "pos": 5,
+   "pos": 6,
    "team": "CELTA DE VINO",
    "pj": 5,
    "pg": 2,
@@ -69,20 +82,20 @@
    "pts": 7
   },
   {
-   "pos": 6,
+   "pos": 7,
    "team": "NOTTINGHAM MIEDO FC",
-   "pj": 5,
+   "pj": 6,
    "pg": 2,
    "pe": 0,
-   "pp": 3,
-   "gf": 13,
-   "gc": 28,
-   "dg": -15,
+   "pp": 4,
+   "gf": 18,
+   "gc": 37,
+   "dg": -19,
    "sn": 0,
    "pts": 6
   },
   {
-   "pos": 7,
+   "pos": 8,
    "team": "VILLANUEVA DE ALCORON",
    "pj": 5,
    "pg": 1,
@@ -95,43 +108,30 @@
    "pts": 5
   },
   {
-   "pos": 8,
-   "team": "F.FUTBOL",
-   "pj": 5,
-   "pg": 1,
-   "pe": 2,
-   "pp": 2,
-   "gf": 15,
-   "gc": 18,
-   "dg": -3,
-   "sn": 0,
-   "pts": 5
-  },
-  {
    "pos": 9,
    "team": "LOS AVISPILLAS DE LA ALCARRIA",
-   "pj": 5,
+   "pj": 6,
    "pg": 1,
    "pe": 1,
-   "pp": 3,
-   "gf": 16,
-   "gc": 11,
-   "dg": 5,
+   "pp": 4,
+   "gf": 17,
+   "gc": 13,
+   "dg": 4,
    "sn": 0,
    "pts": 4
   },
   {
    "pos": 10,
    "team": "LA PONFENTANILA",
-   "pj": 5,
+   "pj": 6,
    "pg": 1,
-   "pe": 0,
+   "pe": 1,
    "pp": 4,
-   "gf": 11,
-   "gc": 30,
+   "gf": 12,
+   "gc": 31,
    "dg": -19,
    "sn": 0,
-   "pts": 3
+   "pts": 4
   }
  ],
  "matches": [
@@ -392,8 +392,8 @@
    "field": "DIO",
    "home": "LA PONFENTANILA",
    "away": "PIAR FC",
-   "hg": null,
-   "ag": null
+   "hg": 1,
+   "ag": 1
   },
   {
    "jornada": 6,
@@ -402,8 +402,8 @@
    "field": "DIO",
    "home": "NOTTINGHAM MIEDO FC",
    "away": "F.FUTBOL",
-   "hg": null,
-   "ag": null
+   "hg": 5,
+   "ag": 9
   },
   {
    "jornada": 6,
@@ -412,8 +412,8 @@
    "field": "DIO",
    "home": "LOS AVISPILLAS DE LA ALCARRIA",
    "away": "LEGION LATINA F.C.",
-   "hg": null,
-   "ag": null
+   "hg": 1,
+   "ag": 2
   },
   {
    "jornada": 6,
@@ -422,8 +422,8 @@
    "field": "DIO",
    "home": "SIENAGA",
    "away": "TALENTO DE BARRIO FC",
-   "hg": null,
-   "ag": null
+   "hg": 2,
+   "ag": 0
   },
   {
    "jornada": 6,
@@ -1041,97 +1041,97 @@
    "rank": 1,
    "name": "Rendy Andrei Biea",
    "team": "LEGION LATINA F.C.",
-   "pj": 2,
+   "pj": 3,
    "goals": 8
   },
   {
    "rank": 2,
-   "name": "Fernando Mitsuo Febres Higa",
-   "team": "F.FUTBOL",
-   "pj": 4,
-   "goals": 6
-  },
-  {
-   "rank": 3,
    "name": "Raul Martínez Jiménez",
    "team": "LOS AVISPILLAS DE LA ALCARRIA",
    "pj": 4,
    "goals": 6
   },
   {
+   "rank": 3,
+   "name": "Fernando Mitsuo Febres Higa",
+   "team": "F.FUTBOL",
+   "pj": 5,
+   "goals": 6
+  },
+  {
    "rank": 4,
+   "name": "Jorge Montero de la Fuente",
+   "team": "NOTTINGHAM MIEDO FC",
+   "pj": 4,
+   "goals": 5
+  },
+  {
+   "rank": 5,
+   "name": "Rodrigo Martínez López",
+   "team": "F.FUTBOL",
+   "pj": 4,
+   "goals": 5
+  },
+  {
+   "rank": 6,
    "name": "Victor Cristóbal Calvo",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 4,
    "goals": 5
   },
   {
-   "rank": 5,
+   "rank": 7,
    "name": "Jose Hurtado Bugarin",
    "team": "LA PONFENTANILA",
-   "pj": 1,
-   "goals": 4
-  },
-  {
-   "rank": 6,
-   "name": "Nelson Giraldo",
-   "team": "TALENTO DE BARRIO FC",
-   "pj": 3,
-   "goals": 4
-  },
-  {
-   "rank": 7,
-   "name": "Ivan Castillo Abad",
-   "team": "NOTTINGHAM MIEDO FC",
-   "pj": 4,
+   "pj": 2,
    "goals": 4
   },
   {
    "rank": 8,
-   "name": "Jeferson Andrey Espinal Bedoya",
+   "name": "Gabriel Mihaila Jiménez",
+   "team": "LA PONFENTANILA",
+   "pj": 3,
+   "goals": 4
+  },
+  {
+   "rank": 9,
+   "name": "Pedro Gonzalez Lopez",
+   "team": "SIENAGA",
+   "pj": 3,
+   "goals": 4
+  },
+  {
+   "rank": 10,
+   "name": "Nelson Giraldo",
    "team": "TALENTO DE BARRIO FC",
    "pj": 4,
    "goals": 4
   },
   {
-   "rank": 9,
+   "rank": 11,
+   "name": "Ivan Castillo Abad",
+   "team": "NOTTINGHAM MIEDO FC",
+   "pj": 5,
+   "goals": 4
+  },
+  {
+   "rank": 12,
+   "name": "Jeferson Andrey Espinal Bedoya",
+   "team": "TALENTO DE BARRIO FC",
+   "pj": 5,
+   "goals": 4
+  },
+  {
+   "rank": 13,
    "name": "Victor Gómez Vázquez",
    "team": "PIAR FC",
    "pj": 5,
    "goals": 4
   },
   {
-   "rank": 10,
-   "name": "Gabriel Mihaila Jiménez",
-   "team": "LA PONFENTANILA",
-   "pj": 2,
-   "goals": 3
-  },
-  {
-   "rank": 11,
+   "rank": 14,
    "name": "José Alberto Baldominos Baldominos",
    "team": "LA PONFENTANILA",
-   "pj": 2,
-   "goals": 3
-  },
-  {
-   "rank": 12,
-   "name": "Alberto Martinez Lopez",
-   "team": "NOTTINGHAM MIEDO FC",
-   "pj": 3,
-   "goals": 3
-  },
-  {
-   "rank": 13,
-   "name": "Jorge Montero de la Fuente",
-   "team": "NOTTINGHAM MIEDO FC",
-   "pj": 3,
-   "goals": 3
-  },
-  {
-   "rank": 14,
-   "name": "Juan José Pastor Rodriguez",
-   "team": "SIENAGA",
    "pj": 3,
    "goals": 3
   },
@@ -1151,99 +1151,99 @@
   },
   {
    "rank": 17,
-   "name": "Alonso Camarillo Blas",
-   "team": "F.FUTBOL",
+   "name": "Alberto Martinez Lopez",
+   "team": "NOTTINGHAM MIEDO FC",
    "pj": 4,
    "goals": 3
   },
   {
    "rank": 18,
-   "name": "Álvaro González López",
-   "team": "SIENAGA",
-   "pj": 4,
-   "goals": 3
-  },
-  {
-   "rank": 19,
    "name": "Jonaiker Oswaldo Bermudez Diaz",
    "team": "TALENTO DE BARRIO FC",
    "pj": 4,
    "goals": 3
   },
   {
+   "rank": 19,
+   "name": "Jonathan Cristopher Escobar de la Cruz",
+   "team": "LEGION LATINA F.C.",
+   "pj": 4,
+   "goals": 3
+  },
+  {
    "rank": 20,
+   "name": "Juan José Pastor Rodriguez",
+   "team": "SIENAGA",
+   "pj": 4,
+   "goals": 3
+  },
+  {
+   "rank": 21,
    "name": "Pablo Herranz Martínez",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 4,
    "goals": 3
   },
   {
-   "rank": 21,
-   "name": "Amine Lamrabat Benkacem-ziani",
+   "rank": 22,
+   "name": "Alonso Camarillo Blas",
    "team": "F.FUTBOL",
-   "pj": 1,
-   "goals": 2
+   "pj": 5,
+   "goals": 3
   },
   {
-   "rank": 22,
+   "rank": 23,
+   "name": "Álvaro González López",
+   "team": "SIENAGA",
+   "pj": 5,
+   "goals": 3
+  },
+  {
+   "rank": 24,
+   "name": "Eric Redondo Serrano",
+   "team": "F.FUTBOL",
+   "pj": 5,
+   "goals": 3
+  },
+  {
+   "rank": 25,
    "name": "Ezequiel Castro Solari",
    "team": "CELTA DE VINO",
    "pj": 1,
    "goals": 2
   },
   {
-   "rank": 23,
+   "rank": 26,
+   "name": "Amine Lamrabat Benkacem-ziani",
+   "team": "F.FUTBOL",
+   "pj": 2,
+   "goals": 2
+  },
+  {
+   "rank": 27,
    "name": "Antonio Santiago Herreros Terol",
    "team": "SIENAGA",
    "pj": 2,
    "goals": 2
   },
   {
-   "rank": 24,
+   "rank": 28,
    "name": "Ivan Kleber Paucar Calzada",
    "team": "LEGION LATINA F.C.",
    "pj": 2,
    "goals": 2
   },
   {
-   "rank": 25,
-   "name": "Pedro Gonzalez Lopez",
-   "team": "SIENAGA",
-   "pj": 2,
-   "goals": 2
-  },
-  {
-   "rank": 26,
-   "name": "Wilson Rodrigo Aguilar Pizarro",
-   "team": "SIENAGA",
-   "pj": 2,
-   "goals": 2
-  },
-  {
-   "rank": 27,
-   "name": "Camilo Villalo",
-   "team": "TALENTO DE BARRIO FC",
-   "pj": 3,
-   "goals": 2
-  },
-  {
-   "rank": 28,
+   "rank": 29,
    "name": "Diego Romero Lopez",
    "team": "CELTA DE VINO",
    "pj": 3,
    "goals": 2
   },
   {
-   "rank": 29,
+   "rank": 30,
    "name": "Iván Avellano Pradillo",
    "team": "CELTA DE VINO",
-   "pj": 3,
-   "goals": 2
-  },
-  {
-   "rank": 30,
-   "name": "Jonathan Cristopher Escobar de la Cruz",
-   "team": "LEGION LATINA F.C.",
    "pj": 3,
    "goals": 2
   },
@@ -1256,232 +1256,232 @@
   },
   {
    "rank": 32,
-   "name": "Alvaro Guerra Gomez",
-   "team": "LOS AVISPILLAS DE LA ALCARRIA",
-   "pj": 4,
+   "name": "Wilson Rodrigo Aguilar Pizarro",
+   "team": "SIENAGA",
+   "pj": 3,
    "goals": 2
   },
   {
    "rank": 33,
-   "name": "Álvaro Moratilla Cortes",
-   "team": "PIAR FC",
-   "pj": 4,
-   "goals": 2
-  },
-  {
-   "rank": 34,
    "name": "Antonio Ramirez Perez",
    "team": "LOS AVISPILLAS DE LA ALCARRIA",
    "pj": 4,
    "goals": 2
   },
   {
-   "rank": 35,
-   "name": "Esteban Fajardo Jurado",
-   "team": "LEGION LATINA F.C.",
+   "rank": 34,
+   "name": "Camilo Villalo",
+   "team": "TALENTO DE BARRIO FC",
    "pj": 4,
    "goals": 2
   },
   {
-   "rank": 36,
+   "rank": 35,
    "name": "Iker Rubio García",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 4,
    "goals": 2
   },
   {
-   "rank": 37,
-   "name": "Jhon Fredy Acosta Rodrgiguez",
-   "team": "TALENTO DE BARRIO FC",
+   "rank": 36,
+   "name": "Jose Sanz Palomar",
+   "team": "F.FUTBOL",
    "pj": 4,
    "goals": 2
   },
   {
-   "rank": 38,
+   "rank": 37,
    "name": "Rachid Zagari Hazouza",
    "team": "LEGION LATINA F.C.",
    "pj": 4,
    "goals": 2
   },
   {
+   "rank": 38,
+   "name": "Alvaro Guerra Gomez",
+   "team": "LOS AVISPILLAS DE LA ALCARRIA",
+   "pj": 5,
+   "goals": 2
+  },
+  {
    "rank": 39,
+   "name": "Álvaro Moratilla Cortes",
+   "team": "PIAR FC",
+   "pj": 5,
+   "goals": 2
+  },
+  {
+   "rank": 40,
+   "name": "Esteban Fajardo Jurado",
+   "team": "LEGION LATINA F.C.",
+   "pj": 5,
+   "goals": 2
+  },
+  {
+   "rank": 41,
+   "name": "Jhon Fredy Acosta Rodrgiguez",
+   "team": "TALENTO DE BARRIO FC",
+   "pj": 5,
+   "goals": 2
+  },
+  {
+   "rank": 42,
+   "name": "Nicarte Ruiz Barrera",
+   "team": "LEGION LATINA F.C.",
+   "pj": 5,
+   "goals": 2
+  },
+  {
+   "rank": 43,
    "name": "David Mateo Calvo",
    "team": "LOS AVISPILLAS DE LA ALCARRIA",
    "pj": 1,
    "goals": 1
   },
   {
-   "rank": 40,
-   "name": "Marcos González López",
-   "team": "SIENAGA",
-   "pj": 1,
+   "rank": 44,
+   "name": "Carlos Blasco Campos",
+   "team": "NOTTINGHAM MIEDO FC",
+   "pj": 2,
    "goals": 1
   },
   {
-   "rank": 41,
+   "rank": 45,
    "name": "Cristian Rodriguez Jurado",
    "team": "LEGION LATINA F.C.",
    "pj": 2,
    "goals": 1
   },
   {
-   "rank": 42,
-   "name": "Julian Lorenzo Lope",
-   "team": "LOS AVISPILLAS DE LA ALCARRIA",
+   "rank": 46,
+   "name": "Marcos González López",
+   "team": "SIENAGA",
    "pj": 2,
    "goals": 1
   },
   {
-   "rank": 43,
-   "name": "Ruben Gomez Rodriguez",
-   "team": "NOTTINGHAM MIEDO FC",
-   "pj": 2,
-   "goals": 1
-  },
-  {
-   "rank": 44,
+   "rank": 47,
    "name": "Adrián Seguín Díaz",
    "team": "CELTA DE VINO",
    "pj": 3,
    "goals": 1
   },
   {
-   "rank": 45,
+   "rank": 48,
+   "name": "Andrés Fernandez Gonzalez",
+   "team": "SIENAGA",
+   "pj": 3,
+   "goals": 1
+  },
+  {
+   "rank": 49,
    "name": "Antonio Díaz Cano",
    "team": "SIENAGA",
    "pj": 3,
    "goals": 1
   },
   {
-   "rank": 46,
+   "rank": 50,
    "name": "Ayman El Ouahabi Darrazi",
    "team": "TALENTO DE BARRIO FC",
    "pj": 3,
    "goals": 1
   },
   {
-   "rank": 47,
-   "name": "Fernando de la Roja Torrejón",
-   "team": "LOS AVISPILLAS DE LA ALCARRIA",
-   "pj": 3,
-   "goals": 1
-  },
-  {
-   "rank": 48,
-   "name": "Jesús Martínez Buiza",
-   "team": "LA PONFENTANILA",
-   "pj": 3,
-   "goals": 1
-  },
-  {
-   "rank": 49,
-   "name": "Junior Tacas Yupanqui",
-   "team": "LEGION LATINA F.C.",
-   "pj": 3,
-   "goals": 1
-  },
-  {
-   "rank": 50,
-   "name": "Luis Montero Delafuente",
-   "team": "NOTTINGHAM MIEDO FC",
-   "pj": 3,
-   "goals": 1
-  },
-  {
    "rank": 51,
-   "name": "Miguel Curiel Pradillos",
+   "name": "Hugo Hernandez Tello",
    "team": "NOTTINGHAM MIEDO FC",
    "pj": 3,
    "goals": 1
   },
   {
    "rank": 52,
+   "name": "Julian Lorenzo Lope",
+   "team": "LOS AVISPILLAS DE LA ALCARRIA",
+   "pj": 3,
+   "goals": 1
+  },
+  {
+   "rank": 53,
+   "name": "Luis Montero Delafuente",
+   "team": "NOTTINGHAM MIEDO FC",
+   "pj": 3,
+   "goals": 1
+  },
+  {
+   "rank": 54,
    "name": "Nicolás Zamora Frutos",
    "team": "CELTA DE VINO",
    "pj": 3,
    "goals": 1
   },
   {
-   "rank": 53,
-   "name": "Andrés Eduardo Uzcategui González",
-   "team": "LOS AVISPILLAS DE LA ALCARRIA",
-   "pj": 4,
-   "goals": 1
-  },
-  {
-   "rank": 54,
-   "name": "Daniel Gomez García",
-   "team": "F.FUTBOL",
-   "pj": 4,
-   "goals": 1
-  },
-  {
    "rank": 55,
-   "name": "Eric Redondo Serrano",
-   "team": "F.FUTBOL",
-   "pj": 4,
+   "name": "Ruben Gomez Rodriguez",
+   "team": "NOTTINGHAM MIEDO FC",
+   "pj": 3,
    "goals": 1
   },
   {
    "rank": 56,
-   "name": "Israel García Pajas",
+   "name": "Fernando de la Roja Torrejón",
    "team": "LOS AVISPILLAS DE LA ALCARRIA",
    "pj": 4,
    "goals": 1
   },
   {
    "rank": 57,
+   "name": "Jesús Martínez Buiza",
+   "team": "LA PONFENTANILA",
+   "pj": 4,
+   "goals": 1
+  },
+  {
+   "rank": 58,
    "name": "Joaquín Sierra Yugueros",
    "team": "LOS AVISPILLAS DE LA ALCARRIA",
    "pj": 4,
    "goals": 1
   },
   {
-   "rank": 58,
-   "name": "Juan Pablo Alvarez Galeano",
-   "team": "PIAR FC",
+   "rank": 59,
+   "name": "Junior Tacas Yupanqui",
+   "team": "LEGION LATINA F.C.",
    "pj": 4,
    "goals": 1
   },
   {
-   "rank": 59,
+   "rank": 60,
    "name": "Mateo Ocón Pérez",
    "team": "PIAR FC",
    "pj": 4,
    "goals": 1
   },
   {
-   "rank": 60,
+   "rank": 61,
    "name": "Miguel Ángel Regueiro Ladero",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 4,
    "goals": 1
   },
   {
-   "rank": 61,
-   "name": "Nicarte Ruiz Barrera",
-   "team": "LEGION LATINA F.C.",
-   "pj": 4,
-   "goals": 1
-  },
-  {
    "rank": 62,
-   "name": "Pedro López Gimeno",
-   "team": "F.FUTBOL",
+   "name": "Miguel Curiel Pradillos",
+   "team": "NOTTINGHAM MIEDO FC",
    "pj": 4,
    "goals": 1
   },
   {
    "rank": 63,
-   "name": "Vicent Castro Mazo",
-   "team": "TALENTO DE BARRIO FC",
-   "pj": 4,
+   "name": "Andrés Eduardo Uzcategui González",
+   "team": "LOS AVISPILLAS DE LA ALCARRIA",
+   "pj": 5,
    "goals": 1
   },
   {
    "rank": 64,
-   "name": "Álvaro Aguado Minchillo",
-   "team": "PIAR FC",
+   "name": "Daniel Gomez García",
+   "team": "F.FUTBOL",
    "pj": 5,
    "goals": 1
   },
@@ -1494,44 +1494,100 @@
   },
   {
    "rank": 66,
-   "name": "German Garcia Feo",
-   "team": "F.FUTBOL",
+   "name": "Erick de la Fuente Vicente",
+   "team": "NOTTINGHAM MIEDO FC",
    "pj": 5,
    "goals": 1
   },
   {
    "rank": 67,
+   "name": "Esteban Granda Maestre",
+   "team": "LOS AVISPILLAS DE LA ALCARRIA",
+   "pj": 5,
+   "goals": 1
+  },
+  {
+   "rank": 68,
    "name": "Héctor Martínez Vicente",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 5,
    "goals": 1
   },
   {
-   "rank": 68,
-   "name": "Jesús Ángel Blasco Sanz",
-   "team": "PIAR FC",
-   "pj": 5,
-   "goals": 1
-  },
-  {
    "rank": 69,
-   "name": "Marcos Pérez Llorente",
+   "name": "Iker Sánchez Fernández",
    "team": "PIAR FC",
    "pj": 5,
    "goals": 1
   },
   {
    "rank": 70,
+   "name": "Israel García Pajas",
+   "team": "LOS AVISPILLAS DE LA ALCARRIA",
+   "pj": 5,
+   "goals": 1
+  },
+  {
+   "rank": 71,
+   "name": "Juan Pablo Alvarez Galeano",
+   "team": "PIAR FC",
+   "pj": 5,
+   "goals": 1
+  },
+  {
+   "rank": 72,
+   "name": "Pedro López Gimeno",
+   "team": "F.FUTBOL",
+   "pj": 5,
+   "goals": 1
+  },
+  {
+   "rank": 73,
    "name": "Tian Duque Rey",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 5,
    "goals": 1
   },
   {
-   "rank": 71,
+   "rank": 74,
+   "name": "Vicent Castro Mazo",
+   "team": "TALENTO DE BARRIO FC",
+   "pj": 5,
+   "goals": 1
+  },
+  {
+   "rank": 75,
    "name": "Victor Esteban Sastre",
    "team": "VILLANUEVA DE ALCORON",
    "pj": 5,
+   "goals": 1
+  },
+  {
+   "rank": 76,
+   "name": "Álvaro Aguado Minchillo",
+   "team": "PIAR FC",
+   "pj": 6,
+   "goals": 1
+  },
+  {
+   "rank": 77,
+   "name": "German Garcia Feo",
+   "team": "F.FUTBOL",
+   "pj": 6,
+   "goals": 1
+  },
+  {
+   "rank": 78,
+   "name": "Jesús Ángel Blasco Sanz",
+   "team": "PIAR FC",
+   "pj": 6,
+   "goals": 1
+  },
+  {
+   "rank": 79,
+   "name": "Marcos Pérez Llorente",
+   "team": "PIAR FC",
+   "pj": 6,
    "goals": 1
   }
  ]
