@@ -1,7 +1,7 @@
 {
  "source": "https://www.ligamas7.com/mod/soccer/situation.aspx?itm=15976",
  "competition": "4ª División Guadalajara · Fútbol 7 · Liga A+7 · Temporada 2026",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-08",
  "standings": [
   {
    "pos": 1,
@@ -437,19 +437,9 @@
   },
   {
    "jornada": 7,
-   "date": "2026-12-12",
-   "time": "",
-   "field": "",
-   "home": "TALENTO DE BARRIO FC",
-   "away": "LEGION LATINA F.C.",
-   "hg": null,
-   "ag": null
-  },
-  {
-   "jornada": 7,
-   "date": "2026-12-12",
-   "time": "",
-   "field": "",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "field": "SA1",
    "home": "F.FUTBOL",
    "away": "LOS AVISPILLAS DE LA ALCARRIA",
    "hg": null,
@@ -457,9 +447,9 @@
   },
   {
    "jornada": 7,
-   "date": "2026-12-12",
-   "time": "",
-   "field": "",
+   "date": "2026-12-13",
+   "time": "18:15",
+   "field": "SA1",
    "home": "SIENAGA",
    "away": "LA PONFENTANILA",
    "hg": null,
@@ -467,9 +457,9 @@
   },
   {
    "jornada": 7,
-   "date": "2026-12-12",
-   "time": "",
-   "field": "",
+   "date": "2026-12-13",
+   "time": "18:15",
+   "field": "DI2",
    "home": "CELTA DE VINO",
    "away": "NOTTINGHAM MIEDO FC",
    "hg": null,
@@ -477,11 +467,21 @@
   },
   {
    "jornada": 7,
-   "date": "2026-12-12",
-   "time": "",
-   "field": "",
+   "date": "2026-12-13",
+   "time": "19:15",
+   "field": "SA2",
    "home": "PIAR FC",
    "away": "VILLANUEVA DE ALCORON",
+   "hg": null,
+   "ag": null
+  },
+  {
+   "jornada": 7,
+   "date": "2026-12-13",
+   "time": "20:00",
+   "field": "HO2",
+   "home": "TALENTO DE BARRIO FC",
+   "away": "LEGION LATINA F.C.",
    "hg": null,
    "ag": null
   },
