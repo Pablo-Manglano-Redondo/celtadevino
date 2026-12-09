@@ -1,7 +1,7 @@
 {
  "source": "https://www.ligamas7.com/mod/soccer/situation.aspx?itm=15976",
  "competition": "4ª División Guadalajara · Fútbol 7 · Liga A+7 · Temporada 2026",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "standings": [
   {
    "pos": 1,
@@ -437,6 +437,16 @@
   },
   {
    "jornada": 7,
+   "date": "2026-12-12",
+   "time": "20:00",
+   "field": "HO2",
+   "home": "TALENTO DE BARRIO FC",
+   "away": "LEGION LATINA F.C.",
+   "hg": null,
+   "ag": null
+  },
+  {
+   "jornada": 7,
    "date": "2026-12-13",
    "time": "17:00",
    "field": "SA1",
@@ -472,16 +482,6 @@
    "field": "SA2",
    "home": "PIAR FC",
    "away": "VILLANUEVA DE ALCORON",
-   "hg": null,
-   "ag": null
-  },
-  {
-   "jornada": 7,
-   "date": "2026-12-13",
-   "time": "20:00",
-   "field": "HO2",
-   "home": "TALENTO DE BARRIO FC",
-   "away": "LEGION LATINA F.C.",
    "hg": null,
    "ag": null
   },
