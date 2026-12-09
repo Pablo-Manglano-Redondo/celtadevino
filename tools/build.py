@@ -43,6 +43,7 @@ M = [
     dict(n=3, id="j3", date="2026-11-08", dl="8 de noviembre", home="Celta de Vino", away="Piar FC", gh=1, ga=2),
     dict(n=4, id="j4", date="2026-11-15", dl="15 de noviembre · Salesianos", home="Siénaga", away="Celta de Vino", gh=1, ga=2),
     dict(n=5, id="j5", date="2026-11-22", dl="22 de noviembre", home="Celta de Vino", away="La Ponfentanila", gh=7, ga=0),
+    dict(n=6, id="j6", date="2026-11-29", dl="29 de noviembre · Salesianos", home="Villanueva de Alcorón", away="Celta de Vino", gh=4, ga=4),
 ]
 for m in M:
     cf, ca = (m["gh"], m["ga"]) if m["home"] == "Celta de Vino" else (m["ga"], m["gh"])
@@ -73,6 +74,27 @@ def kick(m, extra=""):
     return f'<div class="kick">Jornada {m["n"]} · <time datetime="{m["date"]}">{m["dl"]}</time>{extra}</div>'
 
 # --- crónicas ---
+j6_foto = (im("j6-plantilla", "Foto de la plantilla del Celta de Vino tras el partido contra el Villanueva de Alcorón",
+              "Los chavales posando tras el pitido final bajo los focos de Salesianos, con siete grados y cara de haber visto un fantasma.", lazy=False)
+           if (Path(PUB) / "img" / "j6-plantilla.webp").exists() else "")
+j6 = f'''<article class="chron lead" id="j6" aria-labelledby="t6">
+{kick(by["j6"])}
+<h3 class="hl" id="t6">El Celta de Vino remonta con épica y deja escapar la victoria ante el Villanueva de Alcorón (4-4)</h3>
+<p class="dek">Adrián (2), Diego y Johan hacen los deberes, Ezequiel le regala un penalti al portero rival y el arquero del Villanueva se viste de Roberto Carlos en el descuento para dejarnos con cara de tontos.</p>
+{marc(by["j6"])}
+{j6_foto}
+<div class="cols dc"><p>Hay partidos que se pierden porque el rival es bueno y otros en los que directamente te haces el harakiri tú solo. Lo del Celta de Vino ante el Villanueva de Alcorón fue una clase magistral de fútbol 7 al revés. Jugando en superioridad numérica desde antes del descanso y remontando hasta el 3-4, el equipo decidió tirar los tres puntos por la borda y se marchó con un 4-4 que duele más que un balonazo en la oreja con frío.</p>
+<p>El domingo 29 de noviembre no era un domingo cualquiera: día de elecciones, siete grados bajo los focos y partido a las 19:15. En la grada había menos gente que en un concierto de música clásica; entre las urnas y el frío, aquello parecía un entrenamiento a puerta cerrada. Encima el equipo llegó en cuadro: uno pringando en una mesa electoral y dos en la enfermería, incluido el capitán habitual, Iván. El brazalete lo heredó Adrián, que se dejó literalmente el físico en el césped y acabó lesionado en el partido por tirar del carro.</p>
+<p>El duelo empezó como siempre: «Cuidado que tienen buena salida de balón», y al minuto diez ya íbamos 2-0 abajo. Adrián recortó distancias para maquillar el asunto, pero el Villanueva volvió a mojar para poner el 3-1. Con el partido más cuesta arriba que la cuesta de enero, el Celta empezó a tirar desde su casa topándose con un portero rival que hoy se había tomado tres cafés. Para colmo, con 3-1, Ezequiel agarró el balón desde los siete metros y dijo: «Mételo tú, que a mí me da la risa». Penalti directo a las manos del portero.</p>
+<p>El giro de guion llegó a dos minutos del descanso: un jugador del Villanueva se calentó la boca faltando al respeto y se fue a la ducha antes de tiempo. Un hombre más para el Celta. Todo de cara. Qué podía salir mal.</p>
+<p>En la segunda mitad, el Villanueva metió el autobús y el Celta empezó a tocarla como el Barça de Guardiola pero en versión hacendado. Al final, tanto va el cántaro a la fuente que el muro cayó: Diego puso el 3-2, Johan empató a tres y Adrián, cojo y todo, clavó el 3-4. Remontada épica. A celebrarlo al córner como si hubiéramos ganado el Mundial.</p>
+<p>«Fue un partido muy difícil que se nos ponía en contra (un 3-0 que en realidad era 3-1, pero el capitán tiene memoria selectiva), pero gracias a la roja al rival pudimos atacar con mayor intensidad y darle la vuelta al marcador», explica Adrián, que si llega a ir perdiendo de cuatro te dice que remontaron un 7-0.</p>
+<p>Y cuando ya estábamos haciendo cuentas para celebrar la victoria, llegó el momento cumbre del antifútbol. Últimos minutos, falta a favor del Villanueva en su propio campo. Se acerca su portero —el mismo que lo había parado todo—, le pega un zapatazo al cielo de Salesianos y el balón, teledirigido, se cuela hasta la cocina. 4-4. Ni tiempo de reaccionar tuvo el pobre Aitor bajo palos, que se quedó mirando el balón con cara de: «Páralo tú, que a mí me da la risa».</p>
+<p>«Fue una acción desafortunada: recibimos un gol inesperado y nuestro portero no tuvo tiempo de reaccionar», lamenta el capitán, intentando explicar lo inexplicable.</p>
+<p>Adrián se llevó el MVP con su doblete (y su baile de cifras), acompañado por Diego y Johan en el ataque. Arriba somos una apisonadora, pero atrás montamos una verbena digna de las fiestas de nuestro pueblo este fin de semana: cuatro goles en contra, el último de portería a portería y jugando contra seis. Moraleja del domingo: ni con uno más, ni remontando, ni en día de elecciones se libra uno de hacer el ridículo en el descuento.</p></div>
+<h4 class="sub2">Goleadores</h4>
+<dl class="gol"><div><dt><b>Adrián</b></dt><dd>2 goles · MVP</dd></div><div><dt><b>Diego</b></dt><dd>1 gol</dd></div><div><dt><b>Johan</b></dt><dd>1 gol</dd></div></dl></article>'''
+
 j5 = f'''<article class="chron lead" id="j5" aria-labelledby="t5">
 {kick(by["j5"]).replace("Jornada 5 · ", "Jornada 5 · Crónica del ")}
 <h3 class="hl" id="t5">Goleada histórica: el Celta de Vino arrolla a La Ponfentanila por 7-0</h3>
@@ -414,6 +436,7 @@ page = f'''<!DOCTYPE html>
 
 {SEC_LIGA}
 <section class="sec" id="cronicas" aria-labelledby="h-cron"><h2 id="h-cron">Crónicas de los partidos · de la más reciente a la más antigua</h2>
+{j6}
 {j5}
 {j4}
 <div class="grid">
@@ -440,7 +463,7 @@ open(f"{PUB}/index.html", "w", encoding="utf-8").write(page)
 
 # ficheros auxiliares
 open(f"{PUB}/robots.txt", "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
-open(f"{PUB}/sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{SITE}/</loc><lastmod>2026-11-24</lastmod></url></urlset>\n')
+open(f"{PUB}/sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{SITE}/</loc><lastmod>2026-12-09</lastmod></url></urlset>\n')
 def mini(title, sub, msg):
     """Página auxiliar (404, sin conexión) con la misma cabecera, estilos e iconos que la portada."""
     return f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · El Celta de Vino</title><meta name="robots" content="noindex"><meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1715" media="(prefers-color-scheme: dark)"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180"><link rel="manifest" href="/manifest.webmanifest"><script src="/theme.js"></script><link rel="stylesheet" href="/style.css"></head>
