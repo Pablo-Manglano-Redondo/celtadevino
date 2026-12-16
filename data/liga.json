@@ -1,7 +1,7 @@
 {
  "source": "https://www.ligamas7.com/mod/soccer/situation.aspx?itm=15976",
  "competition": "4ª División Guadalajara · Fútbol 7 · Liga A+7 · Temporada 2026",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-16",
  "standings": [
   {
    "pos": 1,
@@ -488,18 +488,8 @@
   {
    "jornada": 8,
    "date": "2026-12-19",
-   "time": "",
-   "field": "",
-   "home": "LEGION LATINA F.C.",
-   "away": "F.FUTBOL",
-   "hg": null,
-   "ag": null
-  },
-  {
-   "jornada": 8,
-   "date": "2026-12-19",
-   "time": "",
-   "field": "",
+   "time": "17:15",
+   "field": "DIO",
    "home": "LOS AVISPILLAS DE LA ALCARRIA",
    "away": "CELTA DE VINO",
    "hg": null,
@@ -508,18 +498,8 @@
   {
    "jornada": 8,
    "date": "2026-12-19",
-   "time": "",
-   "field": "",
-   "home": "VILLANUEVA DE ALCORON",
-   "away": "SIENAGA",
-   "hg": null,
-   "ag": null
-  },
-  {
-   "jornada": 8,
-   "date": "2026-12-19",
-   "time": "",
-   "field": "",
+   "time": "17:15",
+   "field": "DI2",
    "home": "TALENTO DE BARRIO FC",
    "away": "LA PONFENTANILA",
    "hg": null,
@@ -528,10 +508,30 @@
   {
    "jornada": 8,
    "date": "2026-12-19",
-   "time": "",
-   "field": "",
+   "time": "20:15",
+   "field": "HO1",
+   "home": "LEGION LATINA F.C.",
+   "away": "F.FUTBOL",
+   "hg": null,
+   "ag": null
+  },
+  {
+   "jornada": 8,
+   "date": "2026-12-20",
+   "time": "16:00",
+   "field": "SA1",
    "home": "NOTTINGHAM MIEDO FC",
    "away": "PIAR FC",
+   "hg": null,
+   "ag": null
+  },
+  {
+   "jornada": 8,
+   "date": "2026-12-20",
+   "time": "18:00",
+   "field": "DI2",
+   "home": "VILLANUEVA DE ALCORON",
+   "away": "SIENAGA",
    "hg": null,
    "ag": null
   },
