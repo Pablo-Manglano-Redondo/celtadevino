@@ -1,7 +1,7 @@
 {
  "source": "https://www.ligamas7.com/mod/soccer/situation.aspx?itm=15976",
  "competition": "4ª División Guadalajara · Fútbol 7 · Liga A+7 · Temporada 2026",
- "fetched": "2026-12-16",
+ "fetched": "2026-12-17",
  "standings": [
   {
    "pos": 1,
@@ -508,8 +508,8 @@
   {
    "jornada": 8,
    "date": "2026-12-19",
-   "time": "20:15",
-   "field": "HO1",
+   "time": "18:15",
+   "field": "DIO",
    "home": "LEGION LATINA F.C.",
    "away": "F.FUTBOL",
    "hg": null,
